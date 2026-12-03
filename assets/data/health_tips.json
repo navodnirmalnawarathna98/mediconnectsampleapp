@@ -1,0 +1,47 @@
+﻿[
+  {
+    "id": "TIP001",
+    "title": "Stay Hydrated",
+    "description": "Drink enough water throughout the day to support normal body functions.",
+    "category": "Daily Wellness",
+    "image": "assets/images/articles/water.png",
+    "read_time_minutes": 3,
+    "is_featured": true
+  },
+  {
+    "id": "TIP002",
+    "title": "Importance of Regular Exercise",
+    "description": "Regular physical activity can support heart health and general fitness.",
+    "category": "Fitness",
+    "image": "assets/images/articles/exercise.png",
+    "read_time_minutes": 5,
+    "is_featured": true
+  },
+  {
+    "id": "TIP003",
+    "title": "Healthy Eating Habits",
+    "description": "Choose a balanced diet with vegetables, fruits and nutritious foods.",
+    "category": "Nutrition",
+    "image": "assets/images/articles/healthy_food.png",
+    "read_time_minutes": 4,
+    "is_featured": false
+  },
+  {
+    "id": "TIP004",
+    "title": "Get Enough Sleep",
+    "description": "Maintain a regular sleep routine and allow enough time for rest.",
+    "category": "Mental Wellness",
+    "image": "assets/images/articles/sleep.png",
+    "read_time_minutes": 3,
+    "is_featured": false
+  },
+  {
+    "id": "TIP005",
+    "title": "Attend Regular Health Check-ups",
+    "description": "Regular check-ups can help you discuss health concerns with a healthcare professional.",
+    "category": "Preventive Care",
+    "image": "assets/images/articles/checkup.png",
+    "read_time_minutes": 4,
+    "is_featured": true
+  }
+]

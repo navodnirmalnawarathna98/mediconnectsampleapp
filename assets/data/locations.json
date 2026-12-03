@@ -1,0 +1,42 @@
+﻿[
+  {
+    "id": "LOC001",
+    "city": "Colombo",
+    "district": "Colombo",
+    "province": "Western Province",
+    "country": "Sri Lanka",
+    "is_available": true
+  },
+  {
+    "id": "LOC002",
+    "city": "Kandy",
+    "district": "Kandy",
+    "province": "Central Province",
+    "country": "Sri Lanka",
+    "is_available": true
+  },
+  {
+    "id": "LOC003",
+    "city": "Galle",
+    "district": "Galle",
+    "province": "Southern Province",
+    "country": "Sri Lanka",
+    "is_available": true
+  },
+  {
+    "id": "LOC004",
+    "city": "Jaffna",
+    "district": "Jaffna",
+    "province": "Northern Province",
+    "country": "Sri Lanka",
+    "is_available": true
+  },
+  {
+    "id": "LOC005",
+    "city": "Kurunegala",
+    "district": "Kurunegala",
+    "province": "North Western Province",
+    "country": "Sri Lanka",
+    "is_available": true
+  }
+]

@@ -1,0 +1,57 @@
+﻿[
+  {
+    "id": "PKG001",
+    "name": "Basic Health Check-up",
+    "description": "A basic package for general health screening.",
+    "image": "assets/images/services/package_basic.png",
+    "included_tests": ["Full Blood Count", "Fasting Blood Sugar", "Urine Full Report"],
+    "original_price_lkr": 5000,
+    "discount_percentage": 10,
+    "price_lkr": 4500,
+    "is_available": true
+  },
+  {
+    "id": "PKG002",
+    "name": "Heart Health Package",
+    "description": "A package focused on selected heart health indicators.",
+    "image": "assets/images/services/package_heart.png",
+    "included_tests": ["Lipid Profile", "Full Blood Count", "Fasting Blood Sugar"],
+    "original_price_lkr": 7500,
+    "discount_percentage": 10,
+    "price_lkr": 6750,
+    "is_available": true
+  },
+  {
+    "id": "PKG003",
+    "name": "Diabetes Screening Package",
+    "description": "A sample package for diabetes-related screening.",
+    "image": "assets/images/services/package_diabetes.png",
+    "included_tests": ["Fasting Blood Sugar", "Full Blood Count"],
+    "original_price_lkr": 4000,
+    "discount_percentage": 5,
+    "price_lkr": 3800,
+    "is_available": true
+  },
+  {
+    "id": "PKG004",
+    "name": "Thyroid Health Package",
+    "description": "A package containing selected thyroid-related tests.",
+    "image": "assets/images/services/package_thyroid.png",
+    "included_tests": ["Thyroid Function Test", "Full Blood Count"],
+    "original_price_lkr": 6000,
+    "discount_percentage": 10,
+    "price_lkr": 5400,
+    "is_available": true
+  },
+  {
+    "id": "PKG005",
+    "name": "Complete Wellness Package",
+    "description": "A broader sample screening package.",
+    "image": "assets/images/services/package_wellness.png",
+    "included_tests": ["Full Blood Count", "Fasting Blood Sugar", "Lipid Profile", "Urine Full Report"],
+    "original_price_lkr": 9000,
+    "discount_percentage": 15,
+    "price_lkr": 7650,
+    "is_available": true
+  }
+]

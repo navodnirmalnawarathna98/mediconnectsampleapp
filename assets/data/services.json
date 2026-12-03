@@ -1,0 +1,47 @@
+﻿[
+  {
+    "id": "SER001",
+    "name": "Doctor Consultation",
+    "description": "Book an appointment with a qualified doctor.",
+    "icon": "medical_services",
+    "image": "assets/images/services/doctor_consultation.png",
+    "screen": "doctors",
+    "is_available": true
+  },
+  {
+    "id": "SER002",
+    "name": "Laboratory Tests",
+    "description": "Browse and book laboratory tests.",
+    "icon": "biotech",
+    "image": "assets/images/services/laboratory.png",
+    "screen": "laboratory",
+    "is_available": true
+  },
+  {
+    "id": "SER003",
+    "name": "Health Packages",
+    "description": "Explore health check-up packages.",
+    "icon": "health_and_safety",
+    "image": "assets/images/services/health_packages.png",
+    "screen": "health_packages",
+    "is_available": true
+  },
+  {
+    "id": "SER004",
+    "name": "Hospitals and Clinics",
+    "description": "Find hospitals and healthcare centres.",
+    "icon": "local_hospital",
+    "image": "assets/images/services/hospitals.png",
+    "screen": "hospitals",
+    "is_available": true
+  },
+  {
+    "id": "SER005",
+    "name": "Online Consultation",
+    "description": "Connect with doctors through online consultations.",
+    "icon": "video_call",
+    "image": "assets/images/services/online_consultation.png",
+    "screen": "doctors",
+    "is_available": true
+  }
+]

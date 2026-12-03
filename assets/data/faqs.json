@@ -1,0 +1,32 @@
+﻿[
+  {
+    "id": "FAQ001",
+    "question": "How can I book a doctor appointment?",
+    "answer": "Open the Doctors section, select a doctor, choose an available date and time, and confirm your booking.",
+    "category": "Appointments"
+  },
+  {
+    "id": "FAQ002",
+    "question": "Can I cancel an appointment?",
+    "answer": "Yes. Open your Appointments section, select an eligible appointment and use the Cancel option.",
+    "category": "Appointments"
+  },
+  {
+    "id": "FAQ003",
+    "question": "Can I book an online consultation?",
+    "answer": "Yes. Select a doctor who supports online consultations and choose the Online consultation option.",
+    "category": "Consultations"
+  },
+  {
+    "id": "FAQ004",
+    "question": "How can I find laboratory tests?",
+    "answer": "Open the Services section and select Laboratory Tests to browse the available sample tests.",
+    "category": "Laboratory"
+  },
+  {
+    "id": "FAQ005",
+    "question": "How can I update my profile?",
+    "answer": "Open the Profile section and select Edit Profile to update your personal information.",
+    "category": "Account"
+  }
+]

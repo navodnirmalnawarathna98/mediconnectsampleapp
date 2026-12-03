@@ -1,0 +1,72 @@
+﻿[
+  {
+    "id": "APT001",
+    "reference": "MC-2026-001",
+    "patient_id": "PAT001",
+    "doctor_id": "DOC001",
+    "doctor_name": "Dr. Kasun Perera",
+    "hospital_id": "HOS001",
+    "hospital_name": "MediConnect Colombo Medical Centre",
+    "date": "2026-12-08",
+    "time": "09:30 AM",
+    "consultation_type": "In-person",
+    "fee_lkr": 3500,
+    "status": "upcoming"
+  },
+  {
+    "id": "APT002",
+    "reference": "MC-2026-002",
+    "patient_id": "PAT001",
+    "doctor_id": "DOC002",
+    "doctor_name": "Dr. Nadeesha Fernando",
+    "hospital_id": "HOS002",
+    "hospital_name": "MediConnect Kandy Hospital",
+    "date": "2026-12-10",
+    "time": "10:00 AM",
+    "consultation_type": "Online",
+    "fee_lkr": 3000,
+    "status": "upcoming"
+  },
+  {
+    "id": "APT003",
+    "reference": "MC-2026-003",
+    "patient_id": "PAT001",
+    "doctor_id": "DOC003",
+    "doctor_name": "Dr. Tharindu Jayawardena",
+    "hospital_id": "HOS003",
+    "hospital_name": "MediConnect Galle Medical Centre",
+    "date": "2026-11-20",
+    "time": "11:00 AM",
+    "consultation_type": "In-person",
+    "fee_lkr": 2800,
+    "status": "completed"
+  },
+  {
+    "id": "APT004",
+    "reference": "MC-2026-004",
+    "patient_id": "PAT001",
+    "doctor_id": "DOC004",
+    "doctor_name": "Dr. Amaya Wijesinghe",
+    "hospital_id": "HOS001",
+    "hospital_name": "MediConnect Colombo Medical Centre",
+    "date": "2026-11-15",
+    "time": "02:00 PM",
+    "consultation_type": "Online",
+    "fee_lkr": 4500,
+    "status": "cancelled"
+  },
+  {
+    "id": "APT005",
+    "reference": "MC-2026-005",
+    "patient_id": "PAT001",
+    "doctor_id": "DOC005",
+    "doctor_name": "Dr. Dilshan Rathnayake",
+    "hospital_id": "HOS002",
+    "hospital_name": "MediConnect Kandy Hospital",
+    "date": "2026-12-15",
+    "time": "03:00 PM",
+    "consultation_type": "In-person",
+    "fee_lkr": 3200,
+    "status": "upcoming"
+  }
+]

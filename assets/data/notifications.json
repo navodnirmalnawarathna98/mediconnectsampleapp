@@ -1,0 +1,42 @@
+﻿[
+  {
+    "id": "NOT001",
+    "title": "Appointment Confirmed",
+    "message": "Your appointment with Dr. Kasun Perera is confirmed.",
+    "type": "appointment",
+    "date": "2026-12-03T08:30:00",
+    "is_read": false
+  },
+  {
+    "id": "NOT002",
+    "title": "Appointment Reminder",
+    "message": "You have an upcoming appointment on 8 December 2026.",
+    "type": "reminder",
+    "date": "2026-12-03T09:00:00",
+    "is_read": false
+  },
+  {
+    "id": "NOT003",
+    "title": "Health Package Offer",
+    "message": "Explore the Basic Health Check-up package.",
+    "type": "promotion",
+    "date": "2026-12-02T10:00:00",
+    "is_read": true
+  },
+  {
+    "id": "NOT004",
+    "title": "Health Awareness",
+    "message": "Remember to stay hydrated throughout the day.",
+    "type": "health",
+    "date": "2026-12-01T08:00:00",
+    "is_read": false
+  },
+  {
+    "id": "NOT005",
+    "title": "Booking Cancelled",
+    "message": "Your previous appointment has been marked as cancelled.",
+    "type": "appointment",
+    "date": "2026-11-15T14:30:00",
+    "is_read": true
+  }
+]

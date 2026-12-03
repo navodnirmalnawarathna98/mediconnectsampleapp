@@ -1,0 +1,37 @@
+﻿{
+  "id": "PAT001",
+  "full_name": "Amal Perera",
+  "email": "amal.perera@example.com",
+  "phone": "+94771234567",
+  "date_of_birth": "1998-05-15",
+  "gender": "Male",
+  "blood_group": "O+",
+  "profile_image": "assets/images/patient_profile.png",
+  "address": "Colombo, Sri Lanka",
+  "city": "Colombo",
+  "emergency_contact": {
+    "name": "Nimal Perera",
+    "relationship": "Father",
+    "phone": "+94779876543"
+  },
+  "medical_history": {
+    "conditions": [
+      "Sample record: Seasonal allergies",
+      "Sample record: Previous vitamin deficiency",
+      "Sample record: No other condition recorded",
+      "Sample record: General health check-up in 2025",
+      "Sample record: No additional condition recorded"
+    ],
+    "allergies": [
+      "Sample record: Pollen"
+    ],
+    "medications": [
+      "Sample record: No current medication recorded"
+    ],
+    "surgeries": [
+      "Sample record: No previous surgery recorded"
+    ]
+  },
+  "saved_doctor_ids": ["DOC001", "DOC003"],
+  "created_at": "2026-12-01T09:00:00"
+}

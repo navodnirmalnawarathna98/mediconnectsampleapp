@@ -1,0 +1,32 @@
+﻿[
+  {
+    "id": "SP001",
+    "name": "Cardiology",
+    "description": "Specialists who focus on heart and cardiovascular health.",
+    "icon": "favorite"
+  },
+  {
+    "id": "SP002",
+    "name": "Dermatology",
+    "description": "Specialists who focus on skin, hair and nail conditions.",
+    "icon": "face"
+  },
+  {
+    "id": "SP003",
+    "name": "Pediatrics",
+    "description": "Medical care for infants, children and adolescents.",
+    "icon": "child_care"
+  },
+  {
+    "id": "SP004",
+    "name": "Neurology",
+    "description": "Specialists who focus on the brain and nervous system.",
+    "icon": "psychology"
+  },
+  {
+    "id": "SP005",
+    "name": "Orthopedics",
+    "description": "Specialists who focus on bones, joints and muscles.",
+    "icon": "accessibility"
+  }
+]

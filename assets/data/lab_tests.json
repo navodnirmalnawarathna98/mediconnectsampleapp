@@ -1,0 +1,52 @@
+﻿[
+  {
+    "id": "LAB001",
+    "name": "Full Blood Count (FBC)",
+    "description": "A blood test used to check general health and blood cell levels.",
+    "category": "Blood Tests",
+    "price_lkr": 1800,
+    "preparation": "No special preparation usually required.",
+    "estimated_result": "24 hours",
+    "is_available": true
+  },
+  {
+    "id": "LAB002",
+    "name": "Fasting Blood Sugar",
+    "description": "Measures blood glucose levels after fasting.",
+    "category": "Diabetes Tests",
+    "price_lkr": 1200,
+    "preparation": "Follow the laboratory's fasting instructions.",
+    "estimated_result": "Same day",
+    "is_available": true
+  },
+  {
+    "id": "LAB003",
+    "name": "Lipid Profile",
+    "description": "Measures cholesterol and other fats in the blood.",
+    "category": "Heart Health",
+    "price_lkr": 2500,
+    "preparation": "Fasting may be required depending on medical advice.",
+    "estimated_result": "24 hours",
+    "is_available": true
+  },
+  {
+    "id": "LAB004",
+    "name": "Thyroid Function Test",
+    "description": "Checks thyroid hormone levels.",
+    "category": "Hormone Tests",
+    "price_lkr": 3200,
+    "preparation": "Follow your doctor's instructions.",
+    "estimated_result": "48 hours",
+    "is_available": true
+  },
+  {
+    "id": "LAB005",
+    "name": "Urine Full Report",
+    "description": "Examines a urine sample for different health indicators.",
+    "category": "Urine Tests",
+    "price_lkr": 1000,
+    "preparation": "Follow the laboratory's sample collection instructions.",
+    "estimated_result": "Same day",
+    "is_available": true
+  }
+]

@@ -1,0 +1,67 @@
+﻿[
+  {
+    "id": "HOS001",
+    "name": "MediConnect Colombo Medical Centre",
+    "city": "Colombo",
+    "address": "45 Galle Road, Colombo 03",
+    "phone": "+94112345678",
+    "email": "colombo@mediconnect.demo",
+    "image": "assets/images/hospitals/hospital_01.png",
+    "services": ["Cardiology", "Neurology", "Laboratory", "General Medicine"],
+    "opening_hours": "Monday - Saturday, 8:00 AM - 8:00 PM",
+    "rating": 4.8,
+    "is_available": true
+  },
+  {
+    "id": "HOS002",
+    "name": "MediConnect Kandy Hospital",
+    "city": "Kandy",
+    "address": "120 Peradeniya Road, Kandy",
+    "phone": "+94812234567",
+    "email": "kandy@mediconnect.demo",
+    "image": "assets/images/hospitals/hospital_02.png",
+    "services": ["Dermatology", "Orthopedics", "Laboratory", "Pediatrics"],
+    "opening_hours": "Monday - Saturday, 8:00 AM - 7:00 PM",
+    "rating": 4.6,
+    "is_available": true
+  },
+  {
+    "id": "HOS003",
+    "name": "MediConnect Galle Medical Centre",
+    "city": "Galle",
+    "address": "22 Matara Road, Galle",
+    "phone": "+94912234567",
+    "email": "galle@mediconnect.demo",
+    "image": "assets/images/hospitals/hospital_03.png",
+    "services": ["Pediatrics", "ENT", "General Medicine", "Laboratory"],
+    "opening_hours": "Monday - Saturday, 8:00 AM - 6:00 PM",
+    "rating": 4.5,
+    "is_available": true
+  },
+  {
+    "id": "HOS004",
+    "name": "MediConnect Jaffna Hospital",
+    "city": "Jaffna",
+    "address": "18 Hospital Road, Jaffna",
+    "phone": "+94212234567",
+    "email": "jaffna@mediconnect.demo",
+    "image": "assets/images/hospitals/hospital_04.png",
+    "services": ["Gynecology", "Psychiatry", "General Medicine", "Laboratory"],
+    "opening_hours": "Monday - Saturday, 8:00 AM - 7:00 PM",
+    "rating": 4.4,
+    "is_available": true
+  },
+  {
+    "id": "HOS005",
+    "name": "MediConnect Kurunegala Hospital",
+    "city": "Kurunegala",
+    "address": "65 Negombo Road, Kurunegala",
+    "phone": "+94372234567",
+    "email": "kurunegala@mediconnect.demo",
+    "image": "assets/images/hospitals/hospital_05.png",
+    "services": ["General Medicine", "Endocrinology", "Laboratory", "Health Checkups"],
+    "opening_hours": "Monday - Saturday, 8:00 AM - 6:00 PM",
+    "rating": 4.3,
+    "is_available": true
+  }
+]
